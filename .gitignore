@@ -1,0 +1,14 @@
+# Xcode
+DerivedData/
+*.xcuserdata
+*.xcuserstate
+
+# Swift / SPM
+.build/
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+
